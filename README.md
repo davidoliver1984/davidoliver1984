@@ -35,7 +35,7 @@ A fitness platform I built for myself after never finding anything that worked t
 
 <h2> <a href="https://github.com/davidoliver1984/dolved" style="color:#ccc">dolved (in progress)</h2>
 
-A multi-tenant RAG platform built to explore how AI systems should be engineered for real-world use rather than as prototypes. The project documents how I work with AI through ADRs, implementation plans and structured reviews, capturing the reasoning behind architectural decisions as well as the finished code. Designed around deterministic ingestion, secure workspace isolation, provenance-aware retrieval, OpenTelemetry observability and AWS deployment. 
+A multi-tenant RAG platform built with Next.js, Laravel, FastAPI and PostgreSQL. Dolved documents how I work with AI through ADRs, implementation plans and structured reviews, capturing the reasoning behind the architectural decisions throughout. Designed around deterministic ingestion, secure workspace isolation, provenance-aware retrieval, OpenTelemetry observability and AWS deployment. 
 
 <br>
 
