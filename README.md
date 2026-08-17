@@ -1,5 +1,5 @@
 # David Oliver
-Senior developer with 24+ years of experience building web apps and systems with a particular interest in architecture, AWS, AI and security. Always open to new things, get in touch: david [at] aboutmywork [dot] com
+Senior developer with 24+ years of experience and currently focusing on AI, architecture and security. Always open to new things, get in touch: david [at] aboutmywork [dot] com
 
 
 <h2>Featured Personal Projects</h2>
