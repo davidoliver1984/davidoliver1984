@@ -14,7 +14,7 @@ A selection of the personal projects I’m currently building. Commercial work i
 
 A fitness platform I built for myself after never finding anything that worked the way I wanted. It covers workout planning, nutrition tracking, progress analytics and a Laravel/React API-driven architecture designed to evolve as my own requirements change.
 
-<br><br>
+<br>
 
 ![Laravel](https://img.shields.io/badge/-Laravel-333333?style=flat-square&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/-React-333333?style=flat-square&logo=react&logoColor=black)
