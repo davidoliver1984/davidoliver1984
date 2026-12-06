@@ -10,12 +10,12 @@ A selection of the personal projects I’m currently building. Commercial work i
 <tr>
 <td width="100%">
 
-<a href="https://github.com/davidoliver1984/nextrep-showcase"><img src="https://nextrep.dolved.com/nextrep-logo.png" alt="NextRep v1 — engineering showcase" width="220"></a>
-
-<sub>Engineering showcase of a live application · full source available for private technical review on request.</sub>
+<p align="center"><a href="https://github.com/davidoliver1984/nextrep-showcase"><img src="https://nextrep.dolved.com/nextrep-logo.png" alt="NextRep v1 — engineering showcase" width="155"></a></p>
 
 A fitness platform I built for myself after never finding anything that worked the way I wanted. It covers workout planning, nutrition tracking, progress analytics and a Laravel/React API-driven architecture designed to evolve as my own requirements change.
 
+<sub>Engineering showcase of a live application · full source available for private technical review on request.</sub>
+
 <br>
 
 ![Laravel](https://img.shields.io/badge/-Laravel-333333?style=flat-square&logo=laravel&logoColor=white)
@@ -35,12 +35,12 @@ A fitness platform I built for myself after never finding anything that worked t
 <tr>
 <td width="100%">
 
-<a href="https://github.com/davidoliver1984/dolved-showcase"><img src="assets/dolved-wordmark.svg" alt="dolved — custom RAG engineering showcase" width="220"></a>
-
-<sub>Curated custom RAG engineering showcase · full source available for private technical review on request.</sub>
+<p align="center"><a href="https://github.com/davidoliver1984/dolved-showcase"><img src="assets/dolved-wordmark.svg" alt="dolved — custom RAG engineering showcase" width="220"></a></p>
 
 A multi-tenant RAG platform built with Next.js, Laravel, FastAPI and PostgreSQL. Dolved documents how I work with AI through ADRs, implementation plans and structured reviews, capturing the reasoning behind the architectural decisions throughout. Designed around deterministic ingestion, secure workspace isolation, provenance-aware retrieval, OpenTelemetry observability and AWS deployment. 
 
+<sub>Curated custom RAG engineering showcase · full source available for private technical review on request.</sub>
+
 <br>
 
 ![Laravel](https://img.shields.io/badge/-Laravel-333333?style=flat-square&logo=laravel&logoColor=white)
@@ -59,9 +59,11 @@ A multi-tenant RAG platform built with Next.js, Laravel, FastAPI and PostgreSQL.
 <tr>
 <td width="100%">
 
-<h2> <a href="https://github.com/davidoliver1984/fambam" style="color:#ccc">fambam (in progress)</h2>
+<p align="center"><a href="https://github.com/davidoliver1984/fambam-showcase"><img src="assets/famvam-wordmark.svg" alt="Famvam — engineering showcase" width="220"></a></p>
 
-FamBam is a private family photo platform using facial recognition, built with Laravel and a stateless Python AI inference service, designed around privacy, workspace-aware access and clean service boundaries.
+Famvam is a private family photo platform using facial recognition, built with Laravel and a stateless Python AI inference service, designed around privacy, family-space access and clean service boundaries.
+
+<sub>Curated engineering showcase · full source available for private technical review on request.</sub>
 
 <br>
 
