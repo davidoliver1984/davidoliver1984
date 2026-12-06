@@ -1,9 +1,26 @@
 # David Oliver
-Senior developer with 24+ years of experience and currently focusing on AI, architecture and security. Always open to new things, get in touch: david [at] aboutmywork [dot] com
 
+**Senior Software Engineer · AI Engineering · Architecture**
 
-<h2>Featured Personal Projects</h2>
-A selection of the personal projects I’m currently building. Commercial work is either private, client-owned or under NDA.
+<table>
+<tr>
+<td align="center" width="33%"><strong>24+</strong><br><sub>Years of experience</sub></td>
+<td align="center" width="33%"><strong>4</strong><br><sub>Countries worked in</sub></td>
+<td align="center" width="33%"><strong>5</strong><br><sub>Featured projects</sub></td>
+</tr>
+</table>
+
+Senior software engineer with over two decades of international commercial experience, specialising in full-stack development, software architecture, cloud infrastructure and AI engineering.
+
+I design, build and evolve software with an emphasis on maintainability, security, measurable quality and sound architectural decisions.
+
+**Certifications:** AWS Certified Solutions Architect – Associate · Zend Certified Engineer
+
+**Contact:** david [at] aboutmywork [dot] com
+
+## Featured Engineering Projects
+
+A curated collection of independently developed products, demonstrating architecture, implementation, testing and technical decision-making. Commercial work remains private, client-owned or under NDA.
 
 <br>
 <table>
