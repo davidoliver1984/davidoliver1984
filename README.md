@@ -10,7 +10,9 @@ A selection of the personal projects I’m currently building. Commercial work i
 <tr>
 <td width="100%">
 
-<h2><a href="https://github.com/davidoliver1984/nextrep-unified" style="color:#ccc">nextrep v1</h2>
+<a href="https://github.com/davidoliver1984/nextrep-showcase"><img src="https://nextrep.dolved.com/nextrep-logo.png" alt="NextRep v1 — engineering showcase" width="220"></a>
+
+<sub>Engineering showcase of a live application · full source available for private technical review on request.</sub>
 
 A fitness platform I built for myself after never finding anything that worked the way I wanted. It covers workout planning, nutrition tracking, progress analytics and a Laravel/React API-driven architecture designed to evolve as my own requirements change.
 
@@ -33,7 +35,9 @@ A fitness platform I built for myself after never finding anything that worked t
 <tr>
 <td width="100%">
 
-<h2> <a href="https://github.com/davidoliver1984/dolved" style="color:#ccc">dolved (in progress)</h2>
+<a href="https://github.com/davidoliver1984/dolved-showcase"><img src="assets/dolved-wordmark.svg" alt="dolved — custom RAG engineering showcase" width="220"></a>
+
+<sub>Curated custom RAG engineering showcase · full source available for private technical review on request.</sub>
 
 A multi-tenant RAG platform built with Next.js, Laravel, FastAPI and PostgreSQL. Dolved documents how I work with AI through ADRs, implementation plans and structured reviews, capturing the reasoning behind the architectural decisions throughout. Designed around deterministic ingestion, secure workspace isolation, provenance-aware retrieval, OpenTelemetry observability and AWS deployment. 
 
