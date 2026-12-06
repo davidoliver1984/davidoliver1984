@@ -1,20 +1,6 @@
 # David Oliver
 
-**Senior Software Engineer · AI Engineering · Architecture**
-
-<table>
-<tr>
-<td align="center" width="33%"><strong>24+</strong><br><sub>Years of experience</sub></td>
-<td align="center" width="33%"><strong>4</strong><br><sub>Countries worked in</sub></td>
-<td align="center" width="33%"><strong>5</strong><br><sub>Featured projects</sub></td>
-</tr>
-</table>
-
 Senior software engineer with over two decades of international commercial experience, specialising in full-stack development, software architecture, cloud infrastructure and AI engineering.
-
-I design, build and evolve software with an emphasis on maintainability, security, measurable quality and sound architectural decisions.
-
-**Certifications:** AWS Certified Solutions Architect – Associate · Zend Certified Engineer
 
 **Contact:** david [at] aboutmywork [dot] com
 
